@@ -15,8 +15,8 @@
 [ OK] Hidden links 
 [ OK] Template links
 :System Info {OK}
-:Server Pages {Now Developing...}
-:JavaScripts  {Now Developing...}
+:Server Pages {OK}
+:JavaScripts  {OK}
 Not Completed Tasks
 Not Detected.
 Deploy Version 0.3
