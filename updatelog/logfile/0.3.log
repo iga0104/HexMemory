@@ -1,0 +1,67 @@
+UPDATELOG Version0.3
+
+
+Executing HEXUPDATE_LOGVIEWER...
+
+
+(!---Early Access Version)
+
+
+Memory sector:D:\HEXARCHIVE\UPDATELOG\V0.3.LOG
+
+
+-------- HEXMEMORY V0.3 BUILDLOG --------
+
+
+- Added
+
+:Archive System
+:System Viewer
+:Main System
+:Active System
+:Locked System
+:Old System
+:Server Pages
+:System Information
+:Tool Viewer
+:Execute_Error.html
+
+
+- Changed
+
+:Home Structure
+:Archive Layout
+:Navigation System
+:File Structure
+:Project Classification
+
+
+- Improved
+
+:Template System
+:Folder Structure
+:Error Handling
+:Page Management
+
+
+- Fixed
+
+:Multiple unclosed tags
+:CSS path issues
+:Template loading bug
+
+
+- Developer Notes
+
+
+HexMemory is no longer just
+
+a website.
+
+
+It is becoming
+
+an operating system archive.
+
+
+-------- END THE LOG --------

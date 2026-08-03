@@ -1,0 +1,33 @@
+[ OK] index.html 
+[ OK] archive.html 
+[ OK] sysviewer.html 
+[ OK] roadmap.html 
+[ OK] updatelog.html 
+[ OK] docs.html 
+
+[ OK] 403.html 
+[ OK] 404.html 
+[ OK] Execute_Error.html 
+
+[ OK] favicon 
+[ OK] icon.png 
+[ OK] CSS links 
+[ OK] Hidden links 
+[ OK] Template links
+
+Not Completed Tasks
+
+System Viewer
+:Server Pages
+:System Info
+
+Todo Tasks
+
+Complete Builds:
+:System Info {OK}
+Developing Builds:
+:Server Pages {Now Developing...}
+:JavaScripts  {Now Developing...}
+
+Deploy Version 0.3
+{}

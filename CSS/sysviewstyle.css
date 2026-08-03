@@ -1,0 +1,220 @@
+/* HexMemory Sysviewer Style */
+
+
+body {
+
+    background-color: #101820;
+
+    color: #00d9ff;
+
+    font-family: "Courier New", monospace;
+
+    text-align: center;
+
+    margin:0;
+
+}
+
+
+/* タイトル */
+
+h1 {
+
+border-bottom: 2px solid #00d9ff;
+
+font-family: 'Orbitron', sans-serif;
+
+font-size:60px;
+
+letter-spacing:10px;
+
+text-shadow:
+0 0 10px #008cff;
+
+}
+
+
+/* 大区分 */
+
+h2 {
+
+    border-bottom: 1px solid #00d9ff;
+
+    font-size:35px;
+
+    padding-bottom: 10px;
+
+}
+
+
+/* 小区分 */
+
+h3 {
+
+    border-bottom: 0px solid #00d9ff;
+
+    font-size:20px;
+
+    padding-bottom:10px;
+
+}
+
+/* 隠し文字 */
+h6.hidden{
+
+    color: #101830;
+
+    font-size: 20px;
+
+}
+/*隠し文字にマウスを乗せたとき*/
+h6.hidden:hover{
+    color:#001658;
+    text-shadow:0 0 8px #00ffff;
+}
+
+/*セクション*/
+
+section {
+
+    border-bottom: 2px solid #00d9ff
+
+    
+
+}
+
+
+/* 文章 */
+
+p {
+
+    color: #b8c7d9;
+
+    font-size:22px;
+
+}
+
+/*強調オプション*/
+strong {
+
+    color: #00ff66;
+
+    font-size:20px;
+
+}
+/*P文字の強調オプション*/
+p.strong {
+
+    color: #00ff66;
+
+    font-size:20px;
+
+}
+
+
+em {
+
+    color: #ff8800;
+
+    font-size:20px;
+
+}
+/*管理者用文字*/
+.admin {
+
+    color:#b80000;
+
+    font-size:20px;
+
+}
+
+
+
+
+/* リンク */
+
+a {
+
+    color: #ffae00;
+
+    text-decoration: none;
+
+    display: block;
+
+    margin: 20px;
+
+    font-size: 22px;
+
+}
+
+
+/* マウスを乗せた時 */
+
+a:hover {
+
+    color: white;
+
+    text-shadow: 0 0 10px #ffae00;
+
+}
+
+
+/* 画像 */
+
+img {
+
+    width: 250px;
+
+    border: 2px solid #00d9ff;
+
+    box-shadow: 0 0 20px #00d9ff;
+
+}
+
+
+/* 無効化されたオプション */
+
+.disabled {
+
+    color:#555;
+
+    text-decoration-color:#ff6600;
+
+}
+
+
+/* ホームに戻るボタン */
+
+.home-button {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    text-decoration-color: #00d9ff;
+
+}
+
+
+.home-button:hover {
+
+    color: white;
+
+    text-shadow: 0 0 10px #00d9ff;
+
+}
+
+
+/* アイコン設定 */
+
+.icon {
+
+    width: 512px;
+
+    height: 512px;
+
+    border: 0px solid #00d9ff;
+
+    box-shadow: 0 0 0px #00d9ff;
+
+}
