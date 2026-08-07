@@ -1,4 +1,18 @@
 # HexMemory
-HexMemoryのWebサイトソースコード。HTML/CSS/JavaScriptで制作したサイバー風アーカイブシステム。
-主にPS2などのリバースエンジニアリングなどをまとめます。
-[https://](https://hexmemory.0104iga.workers.dev/)
+
+A web-based operating system archive.
+
+## Current Version
+
+V0.3
+
+## Features
+
+- Archive System
+- System Viewer
+- Server Pages
+- Update Log Viewer
+
+## Website
+
+https://hexmemory.pages.dev/

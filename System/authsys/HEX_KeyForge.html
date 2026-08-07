@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>HEXMemory KeyCrypt</title>
+
+<link rel="icon" type="image/png" href="../../images/favicon.png">
+
+<link rel="stylesheet" href="../../CSS/cmd.css">
+
+</head>
+
+
+<body onload="changecmdtext()">
+
+
+<div class="cmd">
+
+
+<h1>
+HEXMemory KeyCrypt
+</h1>
+
+
+<div id="cmd">
+Initializing Key Encryption System...
+</div>
+
+
+<div id="log">
+
+> Waiting for password input...
+
+</div>
+
+
+<br>
+
+
+<input 
+id="password"
+type="text"
+placeholder="Enter Password"
+>
+
+
+<button onclick="generate()">
+Generate Key
+</button>
+
+
+<div id="output">
+
+</div>
+
+
+</div>
+
+
+
+<script src="../../JS/keygen.js"></script>

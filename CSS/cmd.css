@@ -145,3 +145,179 @@ a:hover {
     }
 
 }
+
+/* =============================== */
+/* Input */
+/* =============================== */
+
+input {
+
+    background-color: #000000;
+
+    color: #00ff66;
+
+    border: 1px solid #00ff66;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 16px;
+
+    padding: 8px;
+
+    width: 320px;
+
+    outline: none;
+
+}
+
+input:focus {
+
+    box-shadow: 0 0 10px #00ff66;
+
+}
+
+input::placeholder {
+
+    color: #008833;
+
+}
+
+/* =============================== */
+/* Button */
+/* =============================== */
+
+button {
+
+    background-color: #000000;
+
+    color: #00ff66;
+
+    border: 2px solid #00ff66;
+
+    font-family: "Orbitron", sans-serif;
+
+    font-size: 16px;
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+button:hover {
+
+    background-color: #00ff66;
+
+    color: #000000;
+
+    box-shadow: 0 0 15px #00ff66;
+
+}
+
+button:active {
+
+    transform: scale(0.96);
+
+}
+
+.terminal {
+
+    border: 2px solid #00ff66;
+
+    padding: 20px;
+
+    max-width: 900px;
+
+    margin: auto;
+
+    box-shadow: 0 0 20px #00ff66;
+
+}
+
+/* =============================== */
+/* Select Option */
+/* =============================== */
+
+select {
+
+    background-color: #000000;
+
+    color: #00ff66;
+
+    border: 1px solid #00ff66;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 16px;
+
+    padding: 8px;
+
+    width: 320px;
+
+    outline: none;
+
+    cursor: pointer;
+
+}
+
+
+select:focus {
+
+    box-shadow: 0 0 10px #00ff66;
+
+}
+
+
+/* Option */
+
+option {
+
+    background-color: #000000;
+
+    color: #00ff66;
+
+}
+
+/* =============================== */
+/* Textarea */
+/* =============================== */
+
+textarea {
+
+    background-color: #000000;
+
+    color: #00ff66;
+
+    border: 1px solid #00ff66;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 16px;
+
+    padding: 10px;
+
+    width: 320px;
+
+    height: 120px;
+
+    resize: vertical;
+
+    outline: none;
+
+}
+
+
+textarea:focus {
+
+    box-shadow: 0 0 10px #00ff66;
+
+}
+
+
+textarea::placeholder {
+
+    color: #008833;
+
+}

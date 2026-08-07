@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- 基本設定 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- タイトル -->
+    <title>Login Console - HexCommandSystem</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="CSS/cmd.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body onload="changecmdtext()">
+
+<h1>HEXMEM Authentication Console</h1>
+
+<p id="cmd" class="cmd">C:\Users\HexAdmin></p>
+
+<p id="status" class="status">
+Status : Executing Console...
+</p>
+
+<hr>
+
+<h2>Administrator Authentication</h2>
+
+<p>Login as:</p>
+
+<select id="username">
+
+<option value="Administrator">
+Administrator
+</option>
+
+<option value="Debugger">
+Debugger
+</option>
+
+<option value="ServerAdmin">
+ServerAdmin
+</option>
+
+</select>
+
+<p>Password</p>
+<input type="password" id="password" placeholder="Enter Password"disabled>
+
+<br><br>
+
+<button onclick="login()">
+Authenticate
+</button>
+
+<hr>
+
+<h2>System Log</h2>
+
+<p id="log">
+> Waiting for authentication...
+</p>
+
+<hr>
+
+<p class="path">
+Build : 0.4 Alpha
+</p>
+
+<p class="path">
+Module : HEXMEM_Login.exe
+</p>
+
+<script src="JS/login.js"></script>
+
+</body>
+
+</html>
